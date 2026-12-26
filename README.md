@@ -5,3 +5,4 @@ A data pipeline that tracks which skills employers ask for in Sri Lankan tech jo
 Data source: ITPro.lk RSS feeds.
 
 Status: Milestone 1, source exploration.
+Status: Milestone 2, raw ingestion into SQLite (safe to rerun).
