@@ -1,2 +1,6 @@
 feedparser==6.0.14
 feedparser-sgmllib==2.2.0
+psycopg==3.3.11
+psycopg-binary==3.3.11
+python-dotenv==1.2.5
+tzdata==2026.6
