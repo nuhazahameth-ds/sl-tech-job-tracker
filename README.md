@@ -8,3 +8,4 @@ Status: Milestone 1, source exploration.
 Status: Milestone 2, raw ingestion into SQLite (safe to rerun).
 Status: Milestone 3, HTML cleaning and skill extraction
 Status: Milestone 4, star schema in PostgreSQL
+Status: Milestone 5, scheduled pipeline with logging and quality checks.
